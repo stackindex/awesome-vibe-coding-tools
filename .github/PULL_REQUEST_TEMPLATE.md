@@ -1,12 +1,11 @@
-## Tool
+## Proposed change
 
-- Name:
-- Link:
-- Category:
+- What changed and why?
+- Official evidence link and date checked (for listings)
+- Your relationship to the product, if any
 
-## Checklist
+## For new listings
 
-- [ ] Live and publicly reachable
-- [ ] One-line, factual description
-- [ ] Alphabetical order inside the category
-- [ ] No affiliate or tracking parameters
+- [ ] One product in its best-fitting category, in alphabetical order
+- [ ] Checked for duplicates and previous names
+- [ ] Available today, with a factual description and a direct link without tracking

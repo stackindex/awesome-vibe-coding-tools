@@ -1,17 +1,36 @@
-name: Check links
+name: Check directory
 on:
   pull_request:
   schedule:
     - cron: "0 6 * * 1"
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  lychee:
+  listings:
+    name: Validate listings
     runs-on: ubuntu-latest
+    timeout-minutes: 3
     steps:
-      - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          args: --no-progress --accept 200,206,429 --exclude-mail "README.md"
+          persist-credentials: false
+      - run: python3 -I .github/scripts/check_directory.py
+
+  links:
+    name: Check links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        with:
+          args: >-
+            --no-progress --accept 200,206 --exclude-all-private --max-retries 2
+            --user-agent 'StackIndex-LinkCheck/1.0 (+https://github.com/stackindex/awesome-vibe-coding-tools)'
+            README.md CONTRIBUTING.md
           fail: true

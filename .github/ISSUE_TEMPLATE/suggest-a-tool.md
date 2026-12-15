@@ -1,10 +1,15 @@
 ---
 name: Suggest a tool
-about: Suggest a tool for this list
-labels: suggestion
+about: Propose a tool for editorial review.
+title: "[Suggestion] "
 ---
 
-**Name:**
-**Link:**
-**Category:**
-**What it does (one line):**
+**Product name and official URL**
+
+**Best category and specific task**
+
+**What makes this different from an existing entry?**
+
+**Documentation, demo or installation link and date checked**
+
+**Your relationship to the product, if any**

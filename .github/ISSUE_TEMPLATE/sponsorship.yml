@@ -1,0 +1,31 @@
+name: Sponsorship inquiry
+description: Ask about a paid placement above the directory.
+title: "[Sponsorship] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This inquiry is **public**. Leave out private contact details, payment information and budgets.
+        The placement is labeled **Ad**. Sponsorship does not influence editorial selection.
+  - type: input
+    id: product
+    attributes:
+      label: Product name and official URL
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: What task does this product help readers complete?
+      description: Include a link to a public example or the relevant documentation.
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Preferred dates or duration
+  - type: input
+    id: contact
+    attributes:
+      label: Public business contact page
+      description: Link to your company’s contact page for a private follow-up.
