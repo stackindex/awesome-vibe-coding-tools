@@ -62,6 +62,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Clerk](https://clerk.com/) - Provides prebuilt sign-in, account management and organization components for web and mobile apps.
 - [Cloud Firestore](https://firebase.google.com/docs/firestore) - Stores app data in collections of documents and synchronizes updates with connected clients.
 - [Convex](https://www.convex.dev/) - Runs TypeScript backend functions and automatically updates subscribed interfaces when data changes.
+- [Lazyform](https://lazyform.dev/) - Provides a form backend and prompts for connecting sites built with Lovable, Bolt, v0 or Replit.
 - [Neon](https://neon.com/) - Creates separate Postgres database branches for experiments and preview deployments.
 - [PocketBase](https://pocketbase.io/) - Packages a database, user authentication, file storage and a live API in one executable.
 - [Supabase](https://supabase.com/) - Provides a Postgres database with generated APIs, user authentication and file storage.
