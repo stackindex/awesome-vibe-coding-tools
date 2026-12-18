@@ -21,6 +21,8 @@ Use these sources for discovery. Verify the specific feature against the publish
 
 ## Submitting a change
 
+Submitting your tool? We appreciate a star if you find this directory valuable. Starring is entirely optional and does not influence acceptance.
+
 1. Search for the tool and its previous names. Choose the section that matches the main task in its quickstart.
 2. Add one product per pull request in alphabetical order. Use a clean HTTPS link with no affiliate codes, redirects through shorteners or tracking parameters.
 3. Write one factual sentence about the task and the result. Avoid rankings, slogans and unsupported claims.
@@ -31,7 +33,7 @@ Use these sources for discovery. Verify the specific feature against the publish
 
 Include your evidence link and the date you checked it in the pull request. You can also [suggest a tool](https://github.com/stackindex/awesome-vibe-coding-tools/issues/new?template=suggest-a-tool.md) or report a broken link in an issue.
 
-Automated checks cover formatting, duplicates, ordering and links. The maintainer reviews submissions and decides whether to merge. Approval can be required again when the proposed changes are updated.
+The automatic welcome confirms receipt of your pull request. Automated checks cover formatting, duplicates, ordering and links. The maintainer reviews submissions and decides whether to merge. Approval can be required again when the proposed changes are updated.
 
 ## Sponsorship
 

@@ -5,6 +5,8 @@
 
 Turn a prompt into a working app. Start with a builder or a design, then add a backend and publish a preview. The directory also includes supporting infrastructure and practical guides.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-vibe-coding-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
