@@ -39,4 +39,4 @@ The automatic welcome confirms receipt of your pull request. Automated checks co
 
 We offer one short placement above the category index for products relevant to app builders. Each paid placement starts with **Ad** and includes a product name, a direct link and one factual sentence. We review the destination and claims before accepting a placement. Payment covers the placement only. Editorial inclusion and ordering remain independent.
 
-[Ask about availability](https://github.com/stackindex/awesome-vibe-coding-tools/issues/new?template=sponsorship.yml) with a public product URL and preferred dates. GitHub issues are public. Keep pricing negotiations, billing information and private contact details out of the issue.
+Sponsor through our [PriceKit page](https://pricekit.link/MKe4Ue), then [open a GitHub issue](https://github.com/stackindex/awesome-vibe-coding-tools/issues/new?template=sponsorship.yml) with your product link and preferred dates. GitHub issues are public. Keep pricing negotiations, billing information and private contact details out of the issue.
