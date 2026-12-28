@@ -74,6 +74,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Cloudflare Pages](https://www.cloudflare.com/products/pages/) - Builds frontend projects from a Git repository and creates shareable preview deployments.
 - [Expo Application Services](https://expo.dev/services) - Builds React Native apps in the cloud and submits releases to mobile app stores.
 - [Fly.io](https://fly.io/) - Deploys a containerized application to virtual machines in regions you choose.
+- [GeminiLaunch](https://www.geminilaunch.com/) - Publishes a pasted HTML or React file, or a ZIP of a built site, to a live HTTPS address without Git.
 - [Netlify](https://www.netlify.com/) - Publishes a web project from Git and generates a preview for each proposed change.
 - [Railway](https://railway.com/) - Deploys application services and databases together in a project with configurable environments.
 - [Render](https://render.com/) - Hosts web services, static sites, background workers and databases for an application.
