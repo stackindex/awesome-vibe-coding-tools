@@ -83,6 +83,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) - Collects project instructions for guiding Cursor across different languages and frameworks.
 - [Context Engineering Intro](https://github.com/coleam00/context-engineering-intro) - Provides a project template for supplying coding assistants with requirements, examples and validation steps.
+- [DSH Explore](https://dshapp.ai/templates) - Pairs reusable prompts for games, dashboards and 3D scenes with working examples you can try in a browser.
 - [Lovable Prompt Library](https://docs.lovable.dev/prompting/prompting-library) - Offers reusable prompts for adding features such as uploads, dashboards and authentication.
 - [v0 Templates](https://v0.app/templates) - Provides starter interfaces and apps that you can open and adapt in v0.
 
